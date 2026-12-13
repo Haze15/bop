@@ -12,7 +12,8 @@ jobs:
         with:
           channel: stable
       - run: flutter create --platforms=ios --project-name bop .
-      - run: /usr/libexec/PlistBuddy -c "Add :CADisableMinimumFrameDurationOnPhone bool true" ios/Runner/Info.plist
+      - run: |
+          /usr/libexec/PlistBuddy -c "Set :CADisableMinimumFrameDurationOnPhone true" ios/Runner/Info.plist || /usr/libexec/PlistBuddy -c "Add :CADisableMinimumFrameDurationOnPhone bool true" ios/Runner/Info.plist
       - run: flutter pub get
       - run: flutter build ios --release --no-codesign
       - run: |
