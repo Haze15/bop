@@ -1,11 +1,17 @@
 name: bop
-description: Editeur de headbop 2D avec squelette personnalisable
+description: Bop AMV, editeur d'AMV avec detection des beats
 publish_to: none
-version: 0.1.0
+version: 0.2.0
 environment:
   sdk: ">=3.3.0 <4.0.0"
 dependencies:
   flutter:
     sdk: flutter
+  webview_flutter: ^4.10.0
+  webview_flutter_wkwebview: ^3.16.0
+  share_plus: 10.1.4
+  path_provider: ^2.1.5
 flutter:
   uses-material-design: true
+  assets:
+    - assets/index.html

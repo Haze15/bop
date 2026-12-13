@@ -1,6 +1,9 @@
-# Bop
+# Bop AMV
 
-1. Crée un dépôt GitHub et envoie tout ce dossier dedans.
-2. Onglet Actions, workflow "build", bouton Run workflow.
-3. Télécharge bop-ipa (iPhone) ou bop-windows (PC) dans les artifacts.
-4. L’ipa n’est pas signé : installe-le avec Sideloadly ou AltStore.
+Editeur d'AMV : musique + clips, detection des beats, auto-cut, effets, titre anime, export.
+
+1. Onglet Actions : le workflow "build" se lance a chaque push.
+2. Telecharge `bop.ipa` dans Releases.
+3. L'ipa n'est pas signe : installe-le avec Sideloadly ou AltStore.
+
+L'ancienne version (editeur de headbop) reste dans l'historique git (commit 93cf556).
